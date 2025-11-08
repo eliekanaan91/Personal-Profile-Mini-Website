@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My First Website</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js"></script>
+  </head>
+  <body id="body" class="body">
+    <header class="header">
+      <nav class="nav section-border">
+        <div>
+          <h3>Elie Kanaan</h3>
+        </div>
+        <div class="links">
+          <a id="about" class="link" href="">About</a>
+          <a id="greet" class="link" href="">Greet</a>
+        </div>
+        <div class="profile">
+          <p>EK</p>
+          <img class="profile-img" src="pizza image 1.jpg" alt="pizza image" />
+        </div>
+      </nav>
+    </header>
+
+    <section id="aboutSection" class="about section-border">
+      <div>
+        <h4>About</h4>
+        <div>
+          <h5>Biography</h5>
+          <p>
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Doloremque
+            eaque laborum, corporis tempora maxime debitis! Voluptate vitae aut
+            vero, maiores porro, enim excepturi consequuntur alias provident
+            voluptatibus laborum! Veritatis, amet.
+          </p>
+        </div>
+        <div>
+          <h5>Activities</h5>
+          <ul>
+            <li>Coding</li>
+            <li>Reading</li>
+            <li>Padeling</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="greetSection" class="greet section-border">
+      <div>
+        <h4>Greet</h4>
+        <div>
+          <form>
+            <label for="">Enter your name:</label>
+            <input id="name" placeholder="John Doe" value="" />
+            <button class="button" id="button" type="button">Enter</button>
+          </form>
+          <div>
+            <p id="error" class="error">Please fill the name field.</p>
+            <p id="helloText" class="hello-text">
+              Hello <span id="inputName">Elie Kanaan</span>
+            </p>
+            <p>
+              You clicked the button
+              <span id="buttonClicks"> 0 </span>
+              times.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
